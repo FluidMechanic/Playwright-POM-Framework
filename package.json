@@ -1,0 +1,22 @@
+{
+  "name": "playwrigh-onepark",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test:qa":"ENV=qa npx playwright test --ui",
+    "test:stage":"ENV=stage npx playwright test --ui",
+    "test:prod":"ENV=prod npx playwright test --ui"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0",
+    "playwright": "^1.56.1"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "description": ""
+}
